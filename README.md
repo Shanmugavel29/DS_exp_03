@@ -68,7 +68,7 @@ class LinearQueue {
 ```
 
 ## OUTPUT
-[EXP-3-QUEUE.md](https://github.com/user-attachments/files/36707681/EXP-3-QUEUE.md)
+<img width="1280" height="382" alt="exp3-queue" src="https://github.com/user-attachments/assets/f7e7cc63-31e3-4736-83f1-c2a55d010edd" />
 
 
 ## RESULT
